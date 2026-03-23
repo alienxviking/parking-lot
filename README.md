@@ -89,6 +89,3 @@ To launch the integrated demonstration:
 ```bash
 java -cp out org.metropark.system.MainApp
 ```
-
----
-*Developed for MetroPark Integrated Solutions.*
